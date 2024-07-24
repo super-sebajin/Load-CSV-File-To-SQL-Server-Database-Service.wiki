@@ -1,7 +1,7 @@
 
 # Wiki - Network Topology/App Behavior
 
-Please see the graph below for a basic graphical depiction of the entire service app:
+Please see the graph below for a basic graphical depiction of the desired behavior of the service app:
 
 ```mermaid
 graph TD;
